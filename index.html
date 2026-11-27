@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NORDKAPP SAUNA — Nordic &amp; Baltic Thermal Sanctuary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark">♨</span>
+        <span class="brand-name">NORDKAPP</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#experiences" data-i18n="nav_experiences">Experiences</a>
+        <a href="#ritual" data-i18n="nav_ritual">The Ritual</a>
+        <a href="#pricing" data-i18n="nav_pricing">Passes</a>
+        <a href="#contact" data-i18n="nav_contact">Location</a>
+      </nav>
+      <div class="header-actions">
+        <label for="lang-select" class="sr-only">Language</label>
+        <select id="lang-select" class="lang-select" aria-label="Select language">
+          <option value="en">🇬🇧 English</option>
+          <option value="pl">🇵🇱 Polski</option>
+          <option value="sv">🇸🇪 Svenska</option>
+          <option value="nb">🇳🇴 Norsk</option>
+          <option value="da">🇩🇰 Dansk</option>
+          <option value="fi">🇫🇮 Suomi</option>
+          <option value="is">🇮🇸 Íslenska</option>
+        </select>
+        <button class="btn btn-primary open-booking" data-i18n="nav_book">Book Session</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="container hero-content">
+        <p class="eyebrow" data-i18n="hero_eyebrow">NORDIC THERMAL SANCTUARY</p>
+        <h1 data-i18n="hero_title">Cedar, Steam &amp; Nordic Silence</h1>
+        <p class="hero-subtitle" data-i18n="hero_subtitle">
+          Authentic Finnish smoke saunas, Baltic herbal steam, and glacial cold plunges crafted for deep restoration.
+        </p>
+        <div class="hero-cta">
+          <button class="btn btn-primary btn-lg open-booking" data-i18n="hero_cta_primary">Reserve Your Heat</button>
+          <a href="#experiences" class="btn btn-ghost btn-lg" data-i18n="hero_cta_secondary">Explore Saunas</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-val">95°C</span>
+            <span class="stat-label" data-i18n="stat_heat">Wood-Fired Heat</span>
+          </div>
+          <div class="stat">
+            <span class="stat-val">3°C</span>
+            <span class="stat-label" data-i18n="stat_plunge">Glacial Plunge</span>
+          </div>
+          <div class="stat">
+            <span class="stat-val">7</span>
+            <span class="stat-label" data-i18n="stat_rooms">Thermal Chambers</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiences" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="exp_eyebrow">THERMAL CHAMBERS</p>
+          <h2 data-i18n="exp_title">Four Elements of Nordic Heat</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-badge">90–100°C</div>
+            <h3 data-i18n="card1_title">Savusauna (Smoke Sauna)</h3>
+            <p data-i18n="card1_desc">
+              Traditional chimneyless birch-wood sauna with soft, enveloping löyly steam and deep smoky aroma.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-badge">75–85°C</div>
+            <h3 data-i18n="card2_title">Nordic Cedar Panoramic</h3>
+            <p data-i18n="card2_desc">
+              Floor-to-ceiling fjord views framed in aromatic red cedar, infused with pine needle and juniper oil.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-badge">45°C · 100%</div>
+            <h3 data-i18n="card3_title">Baltic Herbal Steam</h3>
+            <p data-i18n="card3_desc">
+              Dense eucalyptus, birch leaf, and chamomile mist designed to open airways and calm the nervous system.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-badge">2–4°C</div>
+            <h3 data-i18n="card4_title">Glacial Ice Plunge</h3>
+            <p data-i18n="card4_desc">
+              Crisp mineral cold-water immersion pools to trigger endorphins, circulation, and vascular recovery.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ritual" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="ritual_eyebrow">THE CONTRAST CYCLE</p>
+          <h2 data-i18n="ritual_title">How to Practice the Nordic Ritual</h2>
+        </div>
+        <div class="ritual-steps">
+          <div class="ritual-step">
+            <span class="step-num">01</span>
+            <h3 data-i18n="step1_title">Heat (12–15 min)</h3>
+            <p data-i18n="step1_desc">Let dry or steam heat elevate your core temperature and relax deep muscle tension.</p>
+          </div>
+          <div class="ritual-step">
+            <span class="step-num">02</span>
+            <h3 data-i18n="step2_title">Cold (1–3 min)</h3>
+            <p data-i18n="step2_desc">Step into the 3°C plunge or snow shower to constrict vessels and sharpen focus.</p>
+          </div>
+          <div class="ritual-step">
+            <span class="step-num">03</span>
+            <h3 data-i18n="step3_title">Rest (15 min)</h3>
+            <p data-i18n="step3_desc">Recline by the hearth with warm lingonberry tea and let your heart rate settle.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="price_eyebrow">SESSIONS &amp; PASSES</p>
+          <h2 data-i18n="price_title">Choose Your Sanctuary Pass</h2>
+        </div>
+        <div class="pricing-grid">
+          <div class="price-card">
+            <h3 data-i18n="pass1_title">Morning Ritual</h3>
+            <div class="price">€29</div>
+            <p data-i18n="pass1_desc">2-hour access to all thermal chambers, ice plunge, and herbal tea bar.</p>
+            <button class="btn btn-ghost open-booking" data-pass="Morning Ritual" data-i18n="pass_btn">Select Pass</button>
+          </div>
+          <div class="price-card featured">
+            <div class="popular-tag" data-i18n="popular_tag">MOST POPULAR</div>
+            <h3 data-i18n="pass2_title">Full-Day Sanctuary</h3>
+            <div class="price">€49</div>
+            <p data-i18n="pass2_desc">Unlimited daily access, birch vihta whisking, linen robe, and guided aufguss.</p>
+            <button class="btn btn-primary open-booking" data-pass="Full-Day Sanctuary" data-i18n="pass_btn">Select Pass</button>
+          </div>
+          <div class="price-card">
+            <h3 data-i18n="pass3_title">Private Smoke Sauna</h3>
+            <div class="price">€180</div>
+            <p data-i18n="pass3_desc">3-hour private Savusauna reservation for up to 6 guests with personal sauna master.</p>
+            <button class="btn btn-ghost open-booking" data-pass="Private Smoke Sauna" data-i18n="pass_btn">Select Pass</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand">
+          <span class="brand-mark">♨</span>
+          <span class="brand-name">NORDKAPP SAUNA</span>
+        </div>
+        <p class="footer-note" data-i18n="footer_address">Fjordveien 14, Nordic Harbour · Open daily 07:00 – 23:00</p>
+      </div>
+      <p class="footer-copy">© 2026 Nordkapp Sauna. <span data-i18n="footer_rights">All rights reserved.</span></p>
+    </div>
+  </footer>
+
+  <!-- Booking Modal -->
+  <div id="booking-modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="close-modal" aria-label="Close">×</button>
+      <h2 id="modal-title" data-i18n="modal_title">Reserve Your Sauna Session</h2>
+      <form id="booking-form">
+        <div class="form-group">
+          <label for="booking-name" data-i18n="form_name">Full Name</label>
+          <input type="text" id="booking-name" required placeholder="Astrid Lindqvist" />
+        </div>
+        <div class="form-group">
+          <label for="booking-email" data-i18n="form_email">Email</label>
+          <input type="email" id="booking-email" required placeholder="astrid@example.com" />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="booking-date" data-i18n="form_date">Date</label>
+            <input type="date" id="booking-date" required />
+          </div>
+          <div class="form-group">
+            <label for="booking-guests" data-i18n="form_guests">Guests</label>
+            <input type="number" id="booking-guests" min="1" max="10" value="2" required />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" data-i18n="form_submit">Confirm Reservation</button>
+      </form>
+      <p id="booking-success" class="booking-success" hidden data-i18n="form_success">
+        Reservation received! We look forward to welcoming you to the heat.
+      </p>
+    </div>
+  </div>
+
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
